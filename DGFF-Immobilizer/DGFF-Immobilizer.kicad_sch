@@ -10834,10 +10834,6 @@
 		(uuid "39501b57-609c-48d8-a7e1-d83ef2a575e9")
 	)
 	(no_connect
-		(at 275.59 243.84)
-		(uuid "3978e333-6f29-4676-8e51-e3b46f751501")
-	)
-	(no_connect
 		(at 359.41 340.36)
 		(uuid "399b1df6-dbcd-444e-8da3-6c92ce1a9dc0")
 	)
@@ -10850,16 +10846,8 @@
 		(uuid "6c0aeedc-6f25-4e26-9fa2-e2c97c612d43")
 	)
 	(no_connect
-		(at 308.61 243.84)
-		(uuid "762e8efd-832b-43ad-b0a7-d2630c2e30fa")
-	)
-	(no_connect
 		(at 361.95 340.36)
 		(uuid "89139239-aece-485e-bf64-a186e3fbb07b")
-	)
-	(no_connect
-		(at 389.89 243.84)
-		(uuid "985feed0-74c2-41e9-8e74-a9ec101e720b")
 	)
 	(no_connect
 		(at 341.63 340.36)
@@ -12104,6 +12092,16 @@
 			(type default)
 		)
 		(uuid "25011fc2-7bc9-4a6d-b5f5-a832559563f6")
+	)
+	(wire
+		(pts
+			(xy 377.19 243.84) (xy 389.89 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "251a9efa-09ba-4c70-8949-5f9909ac68f6")
 	)
 	(wire
 		(pts
@@ -14177,6 +14175,16 @@
 	)
 	(wire
 		(pts
+			(xy 264.16 243.84) (xy 275.59 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64ca2c26-559a-4c71-a7a5-bb7aea125018")
+	)
+	(wire
+		(pts
 			(xy 387.35 316.23) (xy 387.35 340.36)
 		)
 		(stroke
@@ -14394,6 +14402,16 @@
 			(type default)
 		)
 		(uuid "6ce50882-7d8c-4fa7-87db-5a2ec29a3c31")
+	)
+	(wire
+		(pts
+			(xy 308.61 243.84) (xy 321.31 243.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6d54f5ef-e82a-4069-970e-ec117f0d1cc7")
 	)
 	(wire
 		(pts
@@ -25700,6 +25718,69 @@
 		)
 	)
 	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 264.16 243.84 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "001d1544-856f-4a0e-b262-f24930081240")
+		(property "Reference" "TP17"
+			(at 257.81 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GSYNC_EN"
+			(at 248.285 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 264.16 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 264.16 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 264.16 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "41c4c819-01d2-4efd-8633-d79fac545df7")
+		)
+		(instances
+			(project "DGFF-Immobilizer"
+				(path "/d7fe96ce-c62b-493b-b33b-1ad27f2145be"
+					(reference "TP17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:C")
 		(at 106.68 69.85 0)
 		(unit 1)
@@ -26098,6 +26179,69 @@
 			(project "DGFFAdapter"
 				(path "/d7fe96ce-c62b-493b-b33b-1ad27f2145be"
 					(reference "TP12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 377.19 243.84 90)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "02b51185-ca58-4eb2-b84b-b0d09f4776a2")
+		(property "Reference" "TP19"
+			(at 370.84 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GSYNC_PANEL#"
+			(at 360.68 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 377.19 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 377.19 238.76 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 377.19 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "713ab089-b288-471b-b648-a093635b4831")
+		)
+		(instances
+			(project "DGFF-Immobilizer"
+				(path "/d7fe96ce-c62b-493b-b33b-1ad27f2145be"
+					(reference "TP19")
 					(unit 1)
 				)
 			)
@@ -28715,6 +28859,69 @@
 			(project "DGFFAdapter"
 				(path "/d7fe96ce-c62b-493b-b33b-1ad27f2145be"
 					(reference "C7")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Connector:TestPoint")
+		(at 321.31 243.84 270)
+		(unit 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(uuid "322d4066-df40-4f6a-a715-acb579904d3c")
+		(property "Reference" "TP18"
+			(at 327.66 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "G_SYNC#"
+			(at 335.28 243.84 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Connector_PinHeader_2.54mm:PinHeader_1x01_P2.54mm_Vertical"
+			(at 321.31 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 321.31 248.92 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 321.31 243.84 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6d41f84-5922-40d9-9948-3043474572e2")
+		)
+		(instances
+			(project "DGFF-Immobilizer"
+				(path "/d7fe96ce-c62b-493b-b33b-1ad27f2145be"
+					(reference "TP18")
 					(unit 1)
 				)
 			)
